@@ -1,1 +1,1 @@
-# Comparative-Analysis-of-Text-Representations-for-Tect-to-Image-Generation
+# Comparative-Analysis-of-Text-Representations-for-Text-to-Image-Generation
