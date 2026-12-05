@@ -1,0 +1,6 @@
+{"image_id": "img_001", "image_path": "images/x/img_001.jpg", "class_id": 1, "split": "train", "caption_index": 0, "caption": "a small blue bird on a branch"}
+{"image_id": "img_001", "image_path": "images/x/img_001.jpg", "class_id": 1, "split": "train", "caption_index": 1, "caption": "blue bird perched on wood"}
+{"image_id": "img_002", "image_path": "images/x/img_002.jpg", "class_id": 2, "split": "train", "caption_index": 0, "caption": "red bird with long tail"}
+{"image_id": "img_002", "image_path": "images/x/img_002.jpg", "class_id": 2, "split": "train", "caption_index": 1, "caption": "crimson feathered bird outdoors"}
+{"image_id": "img_003", "image_path": "images/x/img_003.jpg", "class_id": 3, "split": "test", "caption_index": 0, "caption": "yellow bird eating seeds"}
+{"image_id": "img_003", "image_path": "images/x/img_003.jpg", "class_id": 3, "split": "test", "caption_index": 1, "caption": "bright yellow finch at feeder"}

@@ -1,0 +1,13 @@
+{
+  "positive_cosine_mean": 0.9995381832122803,
+  "negative_cosine_mean": NaN,
+  "positive_cosine_std": 0.0,
+  "negative_cosine_std": NaN,
+  "mean_rank": 1.0,
+  "mrr": 1.0,
+  "recall@1": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "encoder": "bilstm_smoke",
+  "split": "test"
+}

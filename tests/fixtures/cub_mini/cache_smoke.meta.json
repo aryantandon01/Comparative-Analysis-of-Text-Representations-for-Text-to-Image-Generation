@@ -1,0 +1,18 @@
+{
+  "image_ids": [
+    "img_003",
+    "img_003"
+  ],
+  "captions": [
+    "yellow bird eating seeds",
+    "bright yellow finch at feeder"
+  ],
+  "class_ids": [
+    3,
+    3
+  ],
+  "shape": [
+    2,
+    32
+  ]
+}

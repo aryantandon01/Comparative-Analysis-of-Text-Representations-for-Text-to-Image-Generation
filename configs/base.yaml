@@ -1,0 +1,30 @@
+seed: 42
+device: auto  # auto | mps | cpu
+projection_dim: 256
+pooling: masked_mean  # masked_mean | cls
+
+data:
+  root: data/cub
+  max_length_bilstm: 32
+  max_length_transformer: 64
+  batch_size: 16
+  num_workers: 0
+
+bilstm:
+  embedding_dim: 300
+  hidden_dim: 256
+  glove_path: null  # e.g. data/glove.6B.300d.txt
+
+transformers:
+  freeze_backbone: true
+  albert_model_id: albert-base-v2
+  roberta_model_id: roberta-base
+
+training:
+  epochs: 5
+  lr: 1.0e-3
+  temperature: 0.07
+
+outputs:
+  dir: outputs
+  checkpoints: checkpoints

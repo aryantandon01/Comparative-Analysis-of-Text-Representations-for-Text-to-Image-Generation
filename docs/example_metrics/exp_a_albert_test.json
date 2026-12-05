@@ -1,0 +1,13 @@
+{
+  "positive_cosine_mean": 0.9248553113611864,
+  "negative_cosine_mean": 0.9209094360215478,
+  "positive_cosine_std": 0.026568583942926067,
+  "negative_cosine_std": 0.02646449665633081,
+  "mean_rank": 5.499147630412547,
+  "mrr": 0.8790357929088984,
+  "recall@1": 0.8518581657006478,
+  "recall@5": 0.9091374019774975,
+  "recall@10": 0.9298329355608592,
+  "encoder": "albert",
+  "split": "test"
+}
